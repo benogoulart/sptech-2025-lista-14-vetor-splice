@@ -1,71 +1,56 @@
+<p align="center">
+  <strong>sptech-2025-lista-14-vetor-splice</strong>
+</p>
 
-# 🧠 Lista 14 - Algoritmos (SPTech)  
-## 🗂️ Alterando e Eliminando Elementos do Vetor
+<p align="center">
+  <sub>Lista 14 - vetor.splice em JavaScript (SPTech, 2025).</sub>
+</p>
 
-Este repositório contém as soluções dos exercícios da **Lista 14** da disciplina de **Algoritmos (SPTech)**, cujo foco é a manipulação de vetores — incluindo cadastro, alteração e remoção de elementos.
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="HTML/JavaScript">
+  <img src="https://img.shields.io/badge/Ano-2025-1F6FEB?style=flat" alt="Ano: 2025">
+  <img src="https://img.shields.io/badge/Status-Ativo-2EA043?style=flat" alt="Status: Ativo">
+</p>
 
-## 📜 Descrição dos Exercícios
+<p align="center">
+  <a href="#sobre">Sobre</a> •
+  <a href="#tecnologias">Tecnologias</a> •
+  <a href="#como-executar">Como executar</a> •
+  <a href="#estrutura">Estrutura</a> •
+  <a href="#contexto">Contexto</a>
+</p>
 
-### 🥝 Exercícios com vetores de frutas
-1. **Cadastro e Deleção Simples**  
-   - Cadastrar frutas (permite repetidos).  
-   - Deletar a **primeira ocorrência** de uma fruta.
+---
 
-2. **Cadastro e Alteração Simples**  
-   - Cadastrar frutas (permite repetidos).  
-   - Alterar a **primeira ocorrência** de uma fruta.
+## Sobre
 
-3. **Cadastro e Deleção de Todas as Ocorrências**  
-   - Cadastrar frutas (permite repetidos).  
-   - Deletar **todas as ocorrências** de uma fruta.
+Lista de exercicios usando `splice` em vetores JavaScript.
 
-4. **Cadastro e Alteração de Todas as Ocorrências**  
-   - Cadastrar frutas (permite repetidos).  
-   - Alterar **todas as ocorrências** de uma fruta.
+## Tecnologias
 
-5. **Cadastro Sem Repetição + Deleção**  
-   - Cadastrar frutas (**não permite repetidos**).  
-   - Deletar uma fruta, se existir.
+| Tecnologia | Detalhe |
+|---|---|
+| HTML/JavaScript | Linguagem/stack principal |
+| SPTech | Instituição / disciplina |
+| 2025 | Ano |
 
-6. **Cadastro Sem Repetição + Alteração**  
-   - Cadastrar frutas (**não permite repetidos**).  
-   - Alterar uma fruta, se existir.
+## Como executar
 
-### 📊 Exercícios com controle de receita mensal
-7. **Controle de Faturamento Mensal (Alteração por Mês)**  
-   - Registrar valores mensais de faturamento.  
-   - Alterar o valor de um mês específico.
+```bash
+Abra o arquivo HTML no navegador.
+```
 
-8. **Ajuste Percentual no Faturamento Anual**  
-   - Registrar valores mensais de faturamento.  
-   - Aumentar os valores registrados em todos os meses por um percentual informado.
+## Estrutura
 
-## 🚀 Tecnologias Utilizadas
-- HTML
-- CSS
-- JavaScript
+Arquivos HTML/JS com os exercicios da lista.
 
-## 🎯 Objetivos
-- Praticar manipulação de vetores/arrays em JavaScript.
-- Implementar operações de cadastro, alteração e exclusão.
-- Aprender a validar dados (como evitar duplicações).
-- Exercitar a lógica aplicada a cenários de uso reais.
+## Contexto
 
-## 🔧 Como Executar
-1. Clone este repositório:  
-   ```
-   git clone https://github.com/Beno-Goulart/Lista14-Vetor.splice.git
-   ```
-2. Acesse a pasta do projeto:
-   ```
-   cd Lista14-Vetor.splice
-   ```
-3. Abra o arquivo `index.html` (ou equivalente) no seu navegador.
+- **Instituição:** SPTech
+- **Ano:** 2025
+- **Tipo:** Projeto escolar / exercício
+- **Repositório original:** `Lista14-Vetor.splice`
 
-## 💡 Observações
-- Cada exercício está separado em seu próprio arquivo HTML, com scripts JS embutidos ou externos.
-- Os exercícios são voltados para prática acadêmica e podem ser aprimorados para fins mais profissionais.
+## Licença
 
-## 👩‍💻 Autora
-Feito por Beno Goulart  
-Aluno(a) da SPTech - 2025
+Este repositório está sob a licença [MIT](LICENSE).
